@@ -1,0 +1,22 @@
+name,group,smiles,n_heavy_atoms,affinity_kcal_mol,ligand_efficiency
+ref_RM5,Reference (RM5),CC(C)c1cc(Cl)cc(C(C)C)c1NC(=O)NS(=O)(=O)c1cc(C(C)(C)O)co1,29,-9.101,0.314
+candidate_1,Top 10 Candidates,Cc1cc(C)c(N[C@@H]2CCCN(C(C)C)C2)nn1,18,-6.884,0.382
+candidate_2,Top 10 Candidates,N#CCc1ccc(NC[C@@H]2CCCO2)nn1,16,-6.504,0.406
+candidate_3,Top 10 Candidates,N#CCc1cc(NC[C@H]2CCCCO2)ncn1,17,-6.754,0.397
+candidate_4,Top 10 Candidates,Cc1cc(NC[C@@H]2CCCO2)ncc1Cl,15,-6.291,0.419
+candidate_5,Top 10 Candidates,Fc1cnc(NC[C@@H]2CCCCO2)cc1F,16,-6.649,0.416
+candidate_6,Top 10 Candidates,N#CCc1cc(NCC[C@@H]2CCCCO2)ncn1,18,-7.035,0.391
+candidate_7,Top 10 Candidates,N#Cc1cc(NCC[C@H]2CCCCO2)ncc1F,18,-7.079,0.393
+candidate_8,Top 10 Candidates,Cc1cc(N[C@H]2CCCN(C(C)C)C2)nn1C,17,-6.068,0.357
+candidate_9,Top 10 Candidates,Cc1cc(C)n(C[C@H]2CCCN(C#N)[C@@H]2C#N)n1,18,-7.054,0.392
+candidate_10,Top 10 Candidates,Cc1cnc(NC[C@H]2CCCCO2)nn1,15,-6.306,0.42
+prior_1,Prior (Control),C[NH+]1CC[C@@H](Oc2cc(N)cc(F)c2)C1,15,-6.105,0.407
+prior_2,Prior (Control),Cc1cc(N)n(-c2ncnc(Cl)c2Cl)n1,15,-6.208,0.414
+prior_3,Prior (Control),Cc1nc2ccc(NC(=O)c3ccc(S(=O)(=O)N(C)C)cc3)cc2o1,25,-8.249,0.33
+prior_4,Prior (Control),Cc1cccc(CN2CCC[C@](O)(C[NH2+]C3CC3)C2=O)c1,21,-7.545,0.359
+prior_5,Prior (Control),COC(=O)Cn1/c(=N/C(=O)C[C@@H]2C=CCC2)nc2ccccn21,23,-7.839,0.341
+prior_6,Prior (Control),COc1ccc(CC(=O)N(C)c2ccccc2)cc1C,20,-7.474,0.374
+prior_7,Prior (Control),C[C@@H](CNC(=O)NCc1nc2ccccc2[nH]1)c1ccccc1,23,-8.158,0.355
+prior_8,Prior (Control),C#CCN(Cc1nccn1C)S(=O)(=O)c1ccc2c(c1)C[C@@H](C)S2,24,-7.621,0.318
+prior_9,Prior (Control),NC(=O)[C@H]1CCN(c2ncncc2Cl)C1,15,-6.281,0.419
+prior_10,Prior (Control),Cc1noc(C)c1S(=O)(=O)Nc1ccc(F)cc1C(=O)N1CCCCCC1,27,-6.628,0.245

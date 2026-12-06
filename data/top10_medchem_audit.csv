@@ -1,0 +1,11 @@
+rank,smiles,mw,logp,tpsa,hbd,hba,rot_bonds,fsp3,pains_pass,pains_alerts,brenk_pass,brenk_alerts,nn_chembl_id,nn_tanimoto,nn_pIC50,nn_smiles
+1,Cc1cc(C)c(N[C@@H]2CCCN(C(C)C)C2)nn1,248.37,2.38,41.05,1,4,3,0.714,True,,True,,ChEMBL_468,0.358,8.2,Cc1cc(C(F)(F)F)cc(O)c1-c1nnc(N[C@@H]2CCCN(C)C2)c2c1CCC2
+2,N#CCc1ccc(NC[C@@H]2CCCO2)nn1,218.26,1.13,70.83,1,5,4,0.545,True,,True,,ChEMBL_539,0.39,6.57,Clc1ccc(-c2nnc(NCC3CCCO3)c3ccccc23)cc1
+3,N#CCc1cc(NC[C@H]2CCCCO2)ncn1,232.29,1.52,70.83,1,5,4,0.583,True,,True,,ChEMBL_539,0.308,6.57,Clc1ccc(-c2nnc(NCC3CCCO3)c3ccccc23)cc1
+4,Cc1cc(NC[C@@H]2CCCO2)ncc1Cl,226.71,2.63,34.15,1,3,3,0.545,True,,True,,ChEMBL_539,0.404,6.57,Clc1ccc(-c2nnc(NCC3CCCO3)c3ccccc23)cc1
+5,Fc1cnc(NC[C@@H]2CCCCO2)cc1F,228.24,2.34,34.15,1,3,3,0.545,True,,True,,ChEMBL_539,0.333,6.57,Clc1ccc(-c2nnc(NCC3CCCO3)c3ccccc23)cc1
+6,N#CCc1cc(NCC[C@@H]2CCCCO2)ncn1,246.31,1.91,70.83,1,5,5,0.615,True,,True,,ChEMBL_719,0.267,6.72,S=c1cc(CC2CCCCO2)[nH]c2nc(Nc3c4c(cc5c3CCC5)CCC4)nn12
+7,N#Cc1cc(NCC[C@H]2CCCCO2)ncc1F,249.29,2.46,57.94,1,4,4,0.538,True,,True,,ChEMBL_719,0.267,6.72,S=c1cc(CC2CCCCO2)[nH]c2nc(Nc3c4c(cc5c3CCC5)CCC4)nn12
+8,Cc1cc(N[C@H]2CCCN(C(C)C)C2)nn1C,236.36,2.01,33.09,1,3,3,0.769,True,,True,,ChEMBL_472,0.349,8.55,Cc1cc(C)c(-c2ccc(N[C@@H]3CCCN(C)C3)nn2)c(O)c1
+9,Cc1cc(C)n(C[C@H]2CCCN(C#N)[C@@H]2C#N)n1,243.31,1.59,68.64,0,4,2,0.615,True,,False,cyanate_/aminonitrile_/thiocyanate,ChEMBL_221,0.253,8.5,CCN1CCC[C@@H](Nc2cc(C)c(-c3ccc(C#N)cc3O)nn2)C1
+10,Cc1cnc(NC[C@H]2CCCCO2)nn1,208.26,1.16,59.93,1,5,3,0.7,True,,True,,ChEMBL_539,0.362,6.57,Clc1ccc(-c2nnc(NCC3CCCO3)c3ccccc23)cc1
