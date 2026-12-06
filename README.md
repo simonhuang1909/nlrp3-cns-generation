@@ -142,8 +142,8 @@ Algorithmically, incorporating a direct `hERG` penalty into the RL reward functi
 The main pipeline runs on Python 3.10+ locally or on Google Colab (a GPU is recommended for Prior and RL training).
 
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone [https://github.com/simonhuang1909/nlrp3-cns-generation.git](https://github.com/simonhuang1909/nlrp3-cns-generation.git)
+cd nlrp3-cns-generation
 python -m venv .venv
 source .venv/bin/activate        # On Windows: .venv\Scripts\activate
 pip install -r requirements.txt
